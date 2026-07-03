@@ -3,141 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>南灯製樽 - 樽修理・新樽製作・樽メンテナンス</title>
+    <meta name="description" content="沖縄県うるま市の南灯製樽。樽修理・新樽製作・樽メンテナンスを行っています。">
+    <title>南灯製樽 | 樽修理・新樽製作・樽メンテナンス</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Header/Navigation -->
-    <header class="header">
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <h1>南灯製樽</h1>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="#home">ホーム</a></li>
-                    <li><a href="#about">について</a></li>
-                    <li><a href="#services">サービス</a></li>
-                    <li><a href="#contact">お問い合わせ</a></li>
-                </ul>
-            </div>
-        </nav>
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="南灯製樽 ホーム">
+                <span class="brand-mark">南灯</span>
+                <span class="brand-text">南灯製樽</span>
+            </a>
+            <nav class="site-nav" aria-label="メインナビゲーション">
+                <a href="#services">Service</a>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h2>樽修理・新樽製作・樽メンテナンス</h2>
-            <p>品質と信頼で、あなたの樽をサポートします</p>
-            <a href="#contact" class="cta-button">お問い合わせ</a>
-        </div>
-        <img src="https://via.placeholder.com/1200x600?text=南灯製樽" alt="南灯製樽" class="hero-image">
-    </section>
-
-    <!-- About Us Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>について</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="https://via.placeholder.com/400x300?text=会社" alt="会社">
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Barrel repair / new making / maintenance</p>
+                <h1 id="hero-title">土地の香りを受けとめる、樽をつくる。</h1>
+                <p class="lead">
+                    南灯製樽は沖縄県うるま市を拠点に、木樽の修理、新樽の製作、
+                    使い続けるためのメンテナンスを一つひとつ手仕事で行っています。
+                </p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#contact">お問い合わせ</a>
+                    <a class="button secondary" href="#services">できることを見る</a>
                 </div>
-                <div class="about-text">
-                    <h3>南灯製樽</h3>
-                    <p class="company-name"><strong>代表：</strong>高良 麦</p>
-                    
-                    <h4>事業内容</h4>
-                    <ul class="services-list">
-                        <li>樽修理</li>
-                        <li>新樽製作</li>
-                        <li>樽メンテナンス</li>
-                    </ul>
+            </div>
+            <figure class="hero-photo image-frame">
+                <img src="photos/introduction.jpg" alt="南灯製樽の工房風景">
+            </figure>
+        </section>
 
-                    <h4>会社情報</h4>
-                    <div class="company-info">
-                        <p><strong>住所：</strong><br>〒904-2232<br>沖縄県うるま市川田４１６－１</p>
-                        <p><strong>電話：</strong><br>080-4440-3929</p>
-                        <p><strong>メール：</strong><br><a href="mailto:takarabaku0406@gmail.com">takarabaku0406@gmail.com</a></p>
+        <section class="intro section-band">
+            <div class="section-inner narrow">
+                <p>
+                    木目、湿度、香り、締まり具合。樽は使われる場所や目的によって、
+                    手を入れるべきところが少しずつ変わります。南灯製樽は、日々の現場で
+                    頼れる道具としての樽を見つめ、修理から新規製作まで丁寧に向き合います。
+                </p>
+            </div>
+        </section>
+
+        <section class="services section-block" id="services" aria-labelledby="services-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Service</p>
+                    <h2 id="services-title">事業内容</h2>
+                </div>
+                <div class="service-list">
+                    <article>
+                        <figure class="service-photo image-frame">
+                            <img src="photos/fix.jpg" alt="樽修理の作業風景">
+                        </figure>
+                        <div class="service-text">
+                            <span class="service-number">01</span>
+                            <h3>樽修理</h3>
+                            <p>割れ、漏れ、たがのゆるみなど、樽の状態を見極めて必要な修理を行います。</p>
+                        </div>
+                    </article>
+                    <article>
+                        <figure class="service-photo image-frame">
+                            <img src="photos/creation.jpg" alt="新樽製作の作業風景">
+                        </figure>
+                        <div class="service-text">
+                            <span class="service-number">02</span>
+                            <h3>新樽製作</h3>
+                            <p>用途や設置環境を伺い、扱いやすく長く使える新樽を製作します。</p>
+                        </div>
+                    </article>
+                    <article>
+                        <figure class="service-photo image-frame">
+                            <img src="photos/maintenance.jpg" alt="樽メンテナンスの作業風景">
+                        </figure>
+                        <div class="service-text">
+                            <span class="service-number">03</span>
+                            <h3>樽メンテナンス</h3>
+                            <p>定期的な点検、調整、保管に関する相談まで、継続使用を支えます。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section-band" id="about" aria-labelledby="about-title">
+            <div class="section-inner about-layout">
+                <div class="about-copy">
+                    <p class="eyebrow">About us</p>
+                    <h2 id="about-title">南灯製樽</h2>
+                    <p class="about-lead">
+                        沖縄の気候と現場に寄り添いながら、樽という道具を次の時間へつなぎます。
+                        修理の相談から新しい樽の製作まで、お気軽にご相談ください。
+                    </p>
+                    <figure class="leader-photo image-frame">
+                        <img src="photos/leader.jpg" alt="南灯製樽 代表 高良麦">
+                    </figure>
+                </div>
+                <dl class="company-profile">
+                    <div>
+                        <dt>代表</dt>
+                        <dd>高良 麦</dd>
+                    </div>
+                    <div>
+                        <dt>所在地</dt>
+                        <dd>〒904-2232<br>沖縄県うるま市川田416-1</dd>
+                    </div>
+                    <div>
+                        <dt>TEL</dt>
+                        <dd><a href="tel:08044403929">080-4440-3929</a></dd>
+                    </div>
+                    <div>
+                        <dt>E-mail</dt>
+                        <dd><a href="mailto:takarabaku0406@gmail.com">takarabaku0406@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>事業内容</dt>
+                        <dd>樽修理・新樽製作・樽メンテナンス</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="contact section-block" id="contact" aria-labelledby="contact-title">
+            <div class="section-inner contact-layout">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2 id="contact-title">樽のご相談はこちらから</h2>
+                </div>
+                <div class="contact-panel">
+                    <p>
+                        修理したい樽の状態、新樽のサイズ、メンテナンスの頻度など、
+                        まずは分かる範囲でお知らせください。
+                    </p>
+                    <div class="contact-actions">
+                        <a class="button primary" href="mailto:takarabaku0406@gmail.com">メールで相談する</a>
+                        <a class="button secondary" href="tel:08044403929">電話する</a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2>サービス</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <img src="https://via.placeholder.com/300x200?text=樽修理" alt="樽修理">
-                    <h3>樽修理</h3>
-                    <p>破損した樽の修理を丁寧に行います。長年の経験と高い技術で、樽を蘇らせます。</p>
-                </div>
-                <div class="service-card">
-                    <img src="https://via.placeholder.com/300x200?text=新樽製作" alt="新樽製作">
-                    <h3>新樽製作</h3>
-                    <p>ご要望に応じた新しい樽を製作いたします。品質と耐久性を重視した製作をお約束します。</p>
-                </div>
-                <div class="service-card">
-                    <img src="https://via.placeholder.com/300x200?text=樽メンテナンス" alt="樽メンテナンス">
-                    <h3>樽メンテナンス</h3>
-                    <p>樽の適切なメンテナンスで、長くお使いいただけます。定期的なお手入れをお勧めします。</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>お問い合わせ</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>連絡先</h3>
-                    <div class="contact-item">
-                        <h4>電話</h4>
-                        <p><a href="tel:08044403929">080-4440-3929</a></p>
-                    </div>
-                    <div class="contact-item">
-                        <h4>メール</h4>
-                        <p><a href="mailto:takarabaku0406@gmail.com">takarabaku0406@gmail.com</a></p>
-                    </div>
-                    <div class="contact-item">
-                        <h4>住所</h4>
-                        <p>〒904-2232<br>沖縄県うるま市川田４１６－１</p>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <h3>お問い合わせフォーム</h3>
-                    <form>
-                        <div class="form-group">
-                            <label for="name">お名前</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">メールアドレス</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">電話番号</label>
-                            <input type="tel" id="phone" name="phone">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">メッセージ</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="submit-button">送信</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 南灯製樽. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="#top" aria-label="南灯製樽 ホーム">
+                <span class="brand-mark">南灯</span>
+                <span class="brand-text">Nanto Cooperage</span>
+            </a>
+            <p>© 2026 Nanto Cooperage. All rights reserved.</p>
         </div>
     </footer>
 </body>
