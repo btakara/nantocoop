@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="description" content="CASK MARKETの商品詳細ページです。">
+    <title>CASK MARKET 商品詳細 | 南灯製樽</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cask-market-page">
+    <script>
+        if (sessionStorage.getItem("nantoBusinessAccess") !== "ok") {
+            window.location.replace("business.html");
+        }
+    </script>
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="南灯製樽 ホーム">
+                <img class="brand-logo" src="assets/logo.svg" alt="南灯製樽">
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="section-inner">
+                <a class="cask-back-link" href="business.html#cask-market-buy">事業者向けページへ戻る</a>
+                <article class="cask-detail" id="caskProductDetail"></article>
+            </div>
+        </section>
+
+        <section class="section-band" id="buy-form">
+            <div class="section-inner cask-form-layout">
+                <div>
+                    <p class="eyebrow">Purchase request</p>
+                    <h2>購入申請</h2>
+                    <p class="lead">この段階ではオンライン決済は行いません。購入申請後、南灯製樽から内容確認のご連絡をします。</p>
+                </div>
+                <form class="cask-form" data-cask-form>
+                    <label class="cask-form-wide">対象商品<input id="purchaseProduct" type="text" name="product" readonly></label>
+                    <label>会社名<input type="text" name="company" required></label>
+                    <label>担当者名<input type="text" name="name" required></label>
+                    <label>メール<input type="email" name="email" required></label>
+                    <label>電話<input type="tel" name="tel"></label>
+                    <label>希望本数<input type="number" name="quantity" min="1"></label>
+                    <label>使用目的<textarea name="purpose"></textarea></label>
+                    <label>希望納期<input type="text" name="deadline"></label>
+                    <label>補修希望<select name="repair"><option>相談したい</option><option>あり</option><option>なし</option></select></label>
+                    <label>配送希望<select name="delivery"><option>相談したい</option><option>あり</option><option>なし</option></select></label>
+                    <label class="cask-form-wide">備考<textarea name="note"></textarea></label>
+                    <button class="button primary" type="submit">購入申請を送る</button>
+                    <p class="cask-form-message" hidden>試作ページのため送信はまだ行われません。正式運用時に送信先を設定します。</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="index.html" aria-label="南灯製樽 ホーム">
+                <img class="brand-logo" src="assets/logo.svg" alt="南灯製樽">
+            </a>
+            <p>Private prototype / CASK MARKET</p>
+        </div>
+    </footer>
+
+    <script src="cask-market-data.js"></script>
+    <script src="cask-market.js"></script>
+</body>
+</html>

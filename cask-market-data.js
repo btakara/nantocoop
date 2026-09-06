@@ -1,0 +1,72 @@
+window.CASK_MARKET_PRODUCTS = [
+    {
+        id: "used-bourbon-cask-200",
+        status: "査定中",
+        name: "USED BOURBON CASK",
+        price: "査定中",
+        image: "photos/repair-detail-04.jpg",
+        type: "バーボン樽",
+        capacity: "200L",
+        wood: "American Oak",
+        previousUse: "Bourbon",
+        quantity: "4本",
+        conditionText: "要点検",
+        conditionRank: "B",
+        maker: "非公開",
+        yearsUsed: "確認中",
+        storage: "屋内保管",
+        leakage: "未確認",
+        repairHistory: "確認中",
+        comment: "液体貯蔵用途での再利用前に、漏れ確認とタガの状態確認をおすすめします。状態次第で内面洗浄、軽微な補修、再チャーリングまで対応可能です。",
+        recommendedUse: "補修後の熟成用、試験熟成用、店舗演出"
+    },
+    {
+        id: "used-rum-cask-200",
+        status: "販売候補",
+        name: "USED RUM CASK",
+        price: "120,000円",
+        image: "photos/case-taragawa.jpg",
+        type: "ラム樽",
+        capacity: "200L",
+        wood: "American Oak",
+        previousUse: "Rum",
+        quantity: "2本",
+        conditionText: "使用可能",
+        conditionRank: "A",
+        maker: "非公開",
+        yearsUsed: "約3年",
+        storage: "屋内保管",
+        leakage: "なし",
+        repairHistory: "軽微な点検済み",
+        comment: "液体貯蔵用途として使用可能な想定です。納品前に最終点検を行い、用途に応じて洗浄や外装仕上げをご提案します。",
+        recommendedUse: "熟成用、追熟用、店舗展示"
+    },
+    {
+        id: "display-cask-awamori-200",
+        status: "販売候補",
+        name: "DISPLAY CASK",
+        price: "45,000円",
+        image: "photos/introduction.jpg",
+        type: "ディスプレイ樽",
+        capacity: "200L",
+        wood: "Oak",
+        previousUse: "Awamori",
+        quantity: "1本",
+        conditionText: "液体貯蔵不可 / 什器用途",
+        conditionRank: "C",
+        maker: "非公開",
+        yearsUsed: "確認中",
+        storage: "屋内保管",
+        leakage: "あり",
+        repairHistory: "なし",
+        comment: "液体貯蔵には向きませんが、店舗什器やディスプレイ用途として活用できます。塗装、ワックス仕上げ、加工も別途ご相談可能です。",
+        recommendedUse: "什器、ディスプレイ、家具加工"
+    }
+];
+
+window.CASK_CONDITIONS = {
+    A: "液体貯蔵用途として使用可能",
+    B: "補修後、液体貯蔵用途として使用可能",
+    C: "什器・ディスプレイ・家具用途向け",
+    D: "解体・加工・樽材利用向け"
+};
