@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex,nofollow">
-    <meta name="description" content="南灯製樽の事業者向けページ。業務で樽を扱う方向けのご案内と、業者専用の中古樽売買サービスCASK MARKETを掲載しています。">
-    <title>事業者向け・CASK MARKET | 南灯製樽</title>
+    <meta name="description" content="南灯製樽の事業者向けページは準備中です。">
+    <title>事業者向けページ | 南灯製樽</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body class="business-page">
@@ -18,150 +18,22 @@
     </header>
 
     <main>
-        <section class="page-hero section-band business-gate" id="businessGate">
-            <div class="section-inner business-gate-layout">
-                <div>
-                    <p class="eyebrow">For business</p>
-                    <h1>事業者向けページ｜CASK MARKET</h1>
-                    <p class="lead">業者専用の中古樽売買サービスです。パスワードを入力してご覧ください。</p>
+        <section class="page-hero section-band business-coming-soon">
+            <div class="section-inner business-coming-soon-inner">
+                <p class="eyebrow">For business</p>
+                <h1>事業者向けページ</h1>
+                <p class="cask-copy">準備中</p>
+                <p class="lead">
+                    CASK MARKETを含む業者向けページは、現在公開準備中です。
+                    内容が整い次第、こちらでご案内します。
+                </p>
+                <div class="hero-actions">
+                    <a class="button primary line-button" href="https://lin.ee/vZzY8Wv" target="_blank" rel="noopener">公式LINEで相談する</a>
+                    <a class="button secondary" href="mailto:baku@nantocoop.com">メールで相談する</a>
+                    <a class="button secondary" href="index.html">ホームへ戻る</a>
                 </div>
-                <form class="password-card" id="businessPasswordForm">
-                    <label for="businessPassword">パスワード</label>
-                    <input id="businessPassword" type="password" autocomplete="current-password" placeholder="パスワードを入力">
-                    <button class="button primary" type="submit">表示する</button>
-                    <p class="password-error" id="passwordError" hidden>パスワードが違います。</p>
-                </form>
             </div>
         </section>
-
-        <div id="businessContent" hidden>
-            <section class="page-hero section-band cask-market-section" id="cask-market">
-                <div class="section-inner cask-hero-inner">
-                    <p class="eyebrow">For business</p>
-                    <h1>事業者向けページ｜CASK MARKET</h1>
-                    <p class="cask-copy">沖縄の樽を、次の使い手へ。</p>
-                    <p class="lead">
-                        酒造所・蒸留所などで役目を終えた樽や、現在使用されていない樽を、南灯製樽が査定・整備し、次の使い手へつなぐ業者専用の樽流通サービスです。
-                        出品者と購入者の間に南灯製樽が入り、査定、価格設定、取引、補修、加工まで一括して対応します。
-                    </p>
-                    <nav class="page-jump-nav cask-jump-nav" aria-label="CASK MARKETメニュー">
-                        <a href="#cask-market-buy">樽を買う</a>
-                        <a href="#cask-market-sell">樽を売る</a>
-                        <a href="#cask-market-condition">CASK CONDITION</a>
-                        <a href="#cask-market-flow">取引の流れ</a>
-                        <a href="#cask-market-fee">手数料</a>
-                    </nav>
-                </div>
-            </section>
-
-            <section class="section-band" id="cask-market-buy">
-                <div class="section-inner">
-                    <div class="section-heading compact">
-                        <p class="eyebrow">Buy</p>
-                        <h2>樽を買う</h2>
-                    </div>
-                    <div class="cask-product-grid" id="caskProductList"></div>
-                </div>
-            </section>
-
-            <section class="section-block" id="cask-market-sell">
-                <div class="section-inner cask-form-layout">
-                    <div>
-                        <p class="eyebrow">Sell</p>
-                        <h2>樽を売る</h2>
-                        <p class="lead">販売価格は、樽の履歴・状態・市場性等を確認したうえで南灯製樽が査定・設定します。</p>
-                    </div>
-                    <form class="cask-form" data-cask-form>
-                        <label>会社名<input type="text" name="company" required></label>
-                        <label>担当者名<input type="text" name="name" required></label>
-                        <label>メールアドレス<input type="email" name="email" required></label>
-                        <label>電話番号<input type="tel" name="tel"></label>
-                        <label>樽の種類<input type="text" name="type"></label>
-                        <label>容量<input type="text" name="capacity"></label>
-                        <label>数量<input type="number" name="quantity" min="1"></label>
-                        <label>前使用酒<input type="text" name="previous-use"></label>
-                        <label>樽メーカー<input type="text" name="maker"></label>
-                        <label>使用年数<input type="text" name="years-used"></label>
-                        <label>保管期間<input type="text" name="storage-period"></label>
-                        <label>保管状態<textarea name="storage"></textarea></label>
-                        <label>漏れの有無<select name="leakage"><option>不明</option><option>なし</option><option>あり</option></select></label>
-                        <label>修理歴<textarea name="repair-history"></textarea></label>
-                        <label>希望引取時期<input type="text" name="pickup"></label>
-                        <label>備考<textarea name="note"></textarea></label>
-                        <label class="cask-form-wide">写真アップロード<input type="file" name="photos" accept="image/*" multiple></label>
-                        <button class="button primary" type="submit">出品申請を送る</button>
-                        <p class="cask-form-message" hidden>試作ページのため送信はまだ行われません。正式運用時に送信先を設定します。</p>
-                    </form>
-                </div>
-            </section>
-
-            <section class="section-band" id="cask-market-condition">
-                <div class="section-inner">
-                    <div class="section-heading compact">
-                        <p class="eyebrow">CASK CONDITION</p>
-                        <h2>南灯製樽の状態評価</h2>
-                    </div>
-                    <div class="cask-condition-grid">
-                        <article><strong>A</strong><p>液体貯蔵用途として使用可能</p></article>
-                        <article><strong>B</strong><p>補修後、液体貯蔵用途として使用可能</p></article>
-                        <article><strong>C</strong><p>什器・ディスプレイ・家具用途向け</p></article>
-                        <article><strong>D</strong><p>解体・加工・樽材利用向け</p></article>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section-block" id="cask-market-flow">
-                <div class="section-inner">
-                    <div class="section-heading compact">
-                        <p class="eyebrow">Flow</p>
-                        <h2>取引の流れ</h2>
-                    </div>
-                    <ol class="cask-flow">
-                        <li><span>SELLER</span><strong>出品申請</strong></li>
-                        <li><span>NANTO COOPERAGE</span><strong>確認・査定・価格設定</strong></li>
-                        <li><span>CASK MARKET</span><strong>掲載</strong></li>
-                        <li><span>BUYER</span><strong>購入申請</strong></li>
-                        <li><span>NANTO COOPERAGE</span><strong>取引仲介・必要に応じて整備</strong></li>
-                        <li><span>DELIVERY</span><strong>引渡し</strong></li>
-                    </ol>
-                </div>
-            </section>
-
-            <section class="section-band" id="cask-market-fee">
-                <div class="section-inner cask-fee-layout">
-                    <div>
-                        <p class="eyebrow">Fee</p>
-                        <h2>手数料</h2>
-                        <p>税や正式な手数料規定は、正式運用時に別途規約に定めます。</p>
-                    </div>
-                    <div class="cask-fee-cards">
-                        <article><span>出品者</span><strong>販売価格の10%</strong></article>
-                        <article><span>購入者</span><strong>販売価格の10%</strong></article>
-                        <article><span>補修・加工・配送等</span><strong>別途見積</strong></article>
-                    </div>
-                    <div class="cask-fee-example">
-                        <h3>販売価格100,000円の場合</h3>
-                        <dl>
-                            <div><dt>出品者受取</dt><dd>90,000円</dd></div>
-                            <div><dt>購入者支払</dt><dd>110,000円</dd></div>
-                            <div><dt>南灯製樽</dt><dd>20,000円</dd></div>
-                        </dl>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section-block">
-                <div class="section-inner cask-reason">
-                    <p class="eyebrow">Why Nanto</p>
-                    <h2>南灯製樽が仲介する理由</h2>
-                    <p>
-                        中古樽は一本一本状態が異なり、適正価格の判断や漏れ・破損の確認が欠かせません。
-                        使用目的に合わせた補修や加工が必要になることも多く、酒造所同士で直接価格交渉する負担もあります。
-                        南灯製樽が査定、整備、仲介を一括して行うことで、ただ売買するだけではなく、樽を次の用途へつなぎます。
-                    </p>
-                </div>
-            </section>
-        </div>
     </main>
 
     <footer class="site-footer">
@@ -172,42 +44,8 @@
                 </a>
                 <p>沖縄県うるま市を拠点に、樽と向き合う手仕事を行っています。</p>
             </div>
-            <p>Private prototype / CASK MARKET</p>
+            <p>Coming soon</p>
         </div>
     </footer>
-
-    <script src="cask-market-data.js"></script>
-    <script src="cask-market.js"></script>
-    <script>
-        (() => {
-            const password = "nanto2026";
-            const accessKey = "nantoBusinessAccess";
-            const form = document.getElementById("businessPasswordForm");
-            const input = document.getElementById("businessPassword");
-            const error = document.getElementById("passwordError");
-            const gate = document.getElementById("businessGate");
-            const content = document.getElementById("businessContent");
-
-            const unlock = () => {
-                gate.hidden = true;
-                content.hidden = false;
-                sessionStorage.setItem(accessKey, "ok");
-            };
-
-            if (sessionStorage.getItem(accessKey) === "ok") {
-                unlock();
-            }
-
-            form.addEventListener("submit", (event) => {
-                event.preventDefault();
-                if (input.value === password) {
-                    unlock();
-                    return;
-                }
-                error.hidden = false;
-                input.select();
-            });
-        })();
-    </script>
 </body>
 </html>

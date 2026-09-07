@@ -1246,6 +1246,16 @@ h3 {
     margin-bottom: 12px;
 }
 
+.business-coming-soon {
+    min-height: calc(100svh - 76px);
+    display: grid;
+    align-items: center;
+}
+
+.business-coming-soon-inner {
+    max-width: 760px;
+}
+
 .cask-market-page .site-header .header-inner {
     justify-content: flex-start;
 }
